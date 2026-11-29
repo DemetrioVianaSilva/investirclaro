@@ -28,6 +28,9 @@ window.APROVA_CONFIG = {
   // Pixel da Meta (Gerenciador de Eventos > Conjuntos de dados). Deixe "" para desligar.
   metaPixelId: "2582991908881606",
 
+  // Microsoft Clarity (gravações de sessão e mapa de calor). ID do projeto em clarity.microsoft.com > Configurações. Deixe "" para desligar.
+  clarityId: "",
+
   emailContato: "demetriovianasilva@gmail.com"
 };
 
@@ -60,6 +63,17 @@ window.APROVA_CONFIG = {
   fbq("track", "PageView");
   var m = location.pathname.match(/certificacoes\/(cpa|cpro-r)\/?$|ferramentas\/planilha|ebooks\/guia/);
   if (m) fbq("track", "ViewContent", { content_name: m[1] || m[0], content_type: "product" });
+})();
+
+/* Microsoft Clarity: grava sessões e mapa de calor (campos de formulário mascarados pelo próprio Clarity) */
+(function () {
+  var id = window.APROVA_CONFIG.clarityId;
+  if (!id || window.clarity) return;
+  window.clarity = function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://www.clarity.ms/tag/" + id;
+  document.head.appendChild(s);
 })();
 
 /* Valores usados nos eventos de compra iniciada */
