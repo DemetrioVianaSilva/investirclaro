@@ -29,7 +29,7 @@ window.APROVA_CONFIG = {
   metaPixelId: "2582991908881606",
 
   // Microsoft Clarity (gravações de sessão e mapa de calor). ID do projeto em clarity.microsoft.com > Configurações. Deixe "" para desligar.
-  clarityId: "",
+  clarityId: "zl7rxp6w01",
 
   emailContato: "demetriovianasilva@gmail.com"
 };
