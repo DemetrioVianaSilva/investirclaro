@@ -217,6 +217,7 @@
       '</div>' +
       '<h2>Gabarito comentado</h2>' +
       '<div class="revisao">' + revHtml + '</div>' +
+      '<p>No Instagram eu posto dicas da prova e de dinheiro no dia a dia: <a href="https://www.instagram.com/demetriovianasilva/" target="_blank" rel="noopener">@demetriovianasilva</a></p>' +
       '<div class="acoes"><button class="btn btn-sec" id="refazer">Refazer o simulado</button></div>' +
       '</div>';
     document.getElementById("refazer").onclick = function () { sortear(); embaralhar(); respostas = new Array(S.questoes.length).fill(null); atual = 0; intro(); topo(); };
