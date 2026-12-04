@@ -1,0 +1,50 @@
+# Investir Claro
+
+> Portal brasileiro de educação financeira e de preparação para as certificações ANBIMA (CPA e C-Pro R), feito por Demétrio Viana Silva, bancário há mais de 14 anos, certificado CPA-20 e CEA. Conteúdo em português do Brasil, sem economês. Os conteúdos são educativos e não são recomendação de investimento.
+
+Informações importantes:
+- Em 2026 a ANBIMA trocou as certificações: a CPA-10 virou CPA, e a CPA-20 deu lugar à C-Pro R (Certificação Profissional ANBIMA de Relacionamento). Quem tem CPA-10, CPA-20 ou CEA precisa fazer a transição até 31/12/2026.
+- O site tem simulados gratuitos (20 questões comentadas, com resultado por tema) e preparatórios pagos com acesso imediato: CPA por R$ 97 e C-Pro R por R$ 147, vendidos pela Hotmart.
+
+## Certificações ANBIMA
+
+- [Certificações ANBIMA](https://investirclaro.com.br/certificacoes/): visão geral dos simulados grátis e dos preparatórios da CPA e da C-Pro R no formato da prova de 2026.
+- [Preparatório CPA (antiga CPA-10)](https://investirclaro.com.br/certificacoes/cpa/): 452 questões comentadas, cálculos resolvidos passo a passo, árvores de diálogo, simulados no formato de 2026 e diagnóstico por tema. R$ 97.
+- [Simulado CPA grátis](https://investirclaro.com.br/certificacoes/cpa/simulado.html): 20 questões comentadas no formato do programa ANBIMA vigente desde 2026.
+- [Preparatório C-Pro R (antiga CPA-20)](https://investirclaro.com.br/certificacoes/cpro-r/): mais de 500 questões comentadas, simulados de 45 questões e casos de cliente no formato de 2026. R$ 147.
+- [Simulado C-Pro R grátis](https://investirclaro.com.br/certificacoes/cpro-r/simulado.html): 20 questões comentadas no formato do programa ANBIMA vigente desde 2026.
+- [CPA-10 e CPA-20 acabaram: o que mudou](https://investirclaro.com.br/artigos/cpa-10-cpa-20-acabaram-o-que-mudou.html): a nova trilha CPA, C-Pro R e C-Pro I, número de questões, nota mínima e prazos.
+- [Transição ANBIMA até 31/12](https://investirclaro.com.br/artigos/transicao-certificacao-anbima-31-dezembro.html): quem migra para o quê e o passo a passo para não perder a certificação.
+- [Como estudar para a CPA em 4 semanas](https://investirclaro.com.br/artigos/cpa-em-4-semanas-plano-de-estudo.html): os 4 temas, o peso de cada um na prova de 50 questões e um plano semana a semana.
+- [C-Pro R ou C-Pro I: qual fazer](https://investirclaro.com.br/artigos/c-pro-r-ou-c-pro-i-qual-fazer.html): diferenças entre as duas e qual combina com a rotina de cada profissional.
+- [C-Pro R e C-Pro I aceitas pela CVM](https://investirclaro.com.br/artigos/c-pro-r-e-c-pro-i-aceitas-pela-cvm.html): desde 1º de dezembro de 2026 as duas atendem ao requisito da CVM para consultor de valores mobiliários.
+
+## Investimentos explicados
+
+- [ETF: o que é, como funciona e como é o imposto](https://investirclaro.com.br/artigos/etf-o-que-e-como-funciona.html)
+- [FII de tijolo, de papel e híbrido](https://investirclaro.com.br/artigos/fii-tijolo-papel-hibrido.html): de onde vem a renda de cada tipo de fundo imobiliário e quando é isenta.
+- [Imposto de renda na bolsa: 4 regras](https://investirclaro.com.br/artigos/ir-na-bolsa-4-regras.html): isenção de R$ 20 mil em ações, FII, ETF, day trade, prejuízo e DARF.
+- [Tabela regressiva do IR na renda fixa](https://investirclaro.com.br/artigos/tabela-regressiva-ir-renda-fixa.html): alíquotas de 22,5% a 15% e quem é isento.
+- [Rentabilidade real](https://investirclaro.com.br/artigos/rentabilidade-real-inflacao.html): rendimento nominal x real e a fórmula para descontar a inflação.
+- [Rende 2% ao mês? Sinais de pirâmide financeira](https://investirclaro.com.br/artigos/piramide-financeira-2-por-cento-ao-mes.html)
+- [Warren Buffett: 5 curiosidades](https://investirclaro.com.br/artigos/warren-buffett-5-curiosidades.html)
+- [Dólar no maior nível em 20 meses](https://investirclaro.com.br/artigos/dolar-maior-nivel-em-20-meses.html)
+
+## Dinheiro no dia a dia
+
+- [Reserva de emergência: 6 ou 12 meses?](https://investirclaro.com.br/artigos/reserva-de-emergencia-6-ou-12-meses.html)
+- [13º salário: em que ordem usar](https://investirclaro.com.br/artigos/13-salario-em-que-ordem-usar.html)
+- [Vale tirar dinheiro do investimento para pagar dívida?](https://investirclaro.com.br/artigos/tirar-investimento-para-pagar-divida.html)
+- [Você sabe quanto deve? 3 passos para começar](https://investirclaro.com.br/artigos/quanto-voce-deve-3-passos-para-comecar.html)
+
+## Ferramentas e materiais
+
+- [Calculadora de juros compostos](https://investirclaro.com.br/calculadora/): grátis, com aportes mensais e evolução ano a ano.
+- [Planilha de controle financeiro mensal](https://investirclaro.com.br/ferramentas/planilha-controle-financeiro.html): Excel com orçamento, gráficos e reserva de emergência. R$ 26,99.
+- [Guia Básico para Sair das Dívidas](https://investirclaro.com.br/ebooks/guia-sair-das-dividas.html): e-book de 49 páginas com plano de 90 dias. R$ 19,90.
+
+## Optional
+
+- [Todos os artigos](https://investirclaro.com.br/artigos/)
+- [Política de privacidade](https://investirclaro.com.br/privacidade.html)
+- [Termos de uso](https://investirclaro.com.br/termos.html)
