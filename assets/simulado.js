@@ -129,25 +129,59 @@
       '<span class="selo ' + (passou ? "ok" : "nao") + '">' + (passou ? "Acima do mínimo de aprovação" : "Abaixo do mínimo de aprovação (" + Math.round(S.minimo * 100) + "%)") + '</span>' +
       '<p class="lead">Informe seu e-mail para liberar o diagnóstico por tema e o gabarito comentado das ' + total + ' questões. Ele aparece na hora, nesta página.</p>' +
       '<form class="form" id="form-lead" novalidate>' +
-      '<div class="campo"><label for="nome">Primeiro nome</label><input id="nome" name="nome" autocomplete="given-name" required></div>' +
-      '<div class="campo"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>' +
+      '<div class="campo"><label for="nome">Primeiro nome</label><input id="nome" name="nome" autocomplete="given-name" maxlength="80" required></div>' +
+      '<div class="campo"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="200" required></div>' +
+      '<div class="campo-site" aria-hidden="true"><label for="site">Site</label><input id="site" name="site" tabindex="-1" autocomplete="off"></div>' +
       '<label class="consent"><input type="checkbox" id="consent" required> <span>Aceito receber conteúdos e ofertas do Investir Claro por e-mail. Posso cancelar quando quiser. <a href="' + (document.documentElement.getAttribute("data-raiz") || "/") + 'privacidade.html">Política de privacidade</a>.</span></label>' +
       '<p class="erro-msg" id="erro" hidden></p>' +
       '<div class="acoes"><button class="btn btn-grande" type="submit">Ver diagnóstico completo</button></div>' +
       '</form></div>';
+    var jaAvisado = "";
     document.getElementById("form-lead").addEventListener("submit", function (e) {
       e.preventDefault();
       var nome = document.getElementById("nome").value.trim();
       var email = document.getElementById("email").value.trim();
       var erro = document.getElementById("erro");
       if (!nome) { erro.textContent = "Digite seu primeiro nome."; erro.hidden = false; return; }
+      if (nome.length > 80) { erro.textContent = "Use só o primeiro nome (até 80 letras)."; erro.hidden = false; return; }
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { erro.textContent = "Confira o e-mail: ele precisa estar no formato nome@dominio.com."; erro.hidden = false; return; }
+      var dica = sugestaoEmail(email);
+      if (dica && email !== jaAvisado) {
+        jaAvisado = email;
+        erro.textContent = "";
+        erro.appendChild(document.createTextNode("Você quis dizer "));
+        var b = document.createElement("button");
+        b.type = "button"; b.className = "link-dica"; b.textContent = dica;
+        b.addEventListener("click", function () { document.getElementById("email").value = dica; erro.hidden = true; });
+        erro.appendChild(b);
+        erro.appendChild(document.createTextNode("? Toque para corrigir, ou envie de novo se o seu e-mail estiver certo."));
+        erro.hidden = false; return;
+      }
       if (!document.getElementById("consent").checked) { erro.textContent = "Marque a caixa de consentimento para continuar."; erro.hidden = false; return; }
-      salvarLead(nome, email, a, total);
+      // campo invisível: só robô preenche; nesse caso não grava o lead
+      if (!document.getElementById("site").value) salvarLead(nome, email, a, total);
       window.aprovaConverter && window.aprovaConverter("lead", S.slug);
       resultado(nome);
     });
     topo();
+  }
+
+  // domínios digitados errado com frequência -> domínio certo
+  var DOMINIOS_ERRADOS = {
+    "gmial.com": "gmail.com", "gmai.com": "gmail.com", "gamil.com": "gmail.com", "gmal.com": "gmail.com",
+    "gnail.com": "gmail.com", "gmaill.com": "gmail.com", "gmail.co": "gmail.com", "gmail.con": "gmail.com",
+    "gmail.cm": "gmail.com", "gmail.om": "gmail.com", "gmail.com.br": "gmail.com", "gmail.br": "gmail.com",
+    "hotmal.com": "hotmail.com", "hotmai.com": "hotmail.com", "hotmial.com": "hotmail.com", "hotmil.com": "hotmail.com",
+    "hormail.com": "hotmail.com", "hotmail.con": "hotmail.com", "hotmail.co": "hotmail.com",
+    "outlok.com": "outlook.com", "outllok.com": "outlook.com", "outlook.con": "outlook.com",
+    "icloud.com.br": "icloud.com", "iclod.com": "icloud.com", "icould.com": "icloud.com", "icloud.con": "icloud.com",
+    "yaho.com.br": "yahoo.com.br", "yahoo.com.b": "yahoo.com.br", "yahoo.con.br": "yahoo.com.br"
+  };
+  function sugestaoEmail(email) {
+    var i = email.lastIndexOf("@");
+    if (i < 1) return "";
+    var dom = email.slice(i + 1).toLowerCase(), certo = DOMINIOS_ERRADOS[dom];
+    return certo ? email.slice(0, i + 1) + certo : "";
   }
 
   function salvarLead(nome, email, a, total) {
