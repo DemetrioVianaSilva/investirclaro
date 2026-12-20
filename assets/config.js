@@ -119,7 +119,7 @@ document.addEventListener("DOMContentLoaded", function () {
       return;
     }
     /* src na Hotmart mostra a origem da venda no relatório (gads = veio de anúncio do Google) */
-    var o = window.icOrigem(), src = o.gclid ? "gads" : (o.utm_source || "");
+    var o = window.icOrigem(), src = o.gclid ? "gads" : (o.utm_source || "site");
     if (src) url += (url.indexOf("?") >= 0 ? "&" : "?") + "src=" + encodeURIComponent(src.replace(/[^\w-]/g, "").slice(0, 30));
     a.href = url;
     a.target = "_blank";
